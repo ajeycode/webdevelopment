@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working On It</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(77, 16, 108);
+        }
+
+        .container {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .flowers {
+            display: flex;
+        }
+
+        .flowers span {
+            display: inline-block;
+            font-size: 30px;
+            padding: 10px;
+            animation: bounce 0.6s infinite ease-in-out;
+        }
+
+        .flowers span:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .flowers span:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .flowers span:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        .text {
+            color:rgb(195, 105, 222);
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        .dots::after {
+            content: "";
+            animation: loading 2s steps(4) infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes loading {
+            0% {
+                content: "";
+            }
+
+            25% {
+                content: ".";
+            }
+
+            50% {
+                content: "..";
+            }
+
+            75% {
+                content: "...";
+            }
+
+            100% {
+                content: "....";
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="flowers">
+            <span>🌸</span>
+            <span>🌸</span>
+            <span>🌸</span>
+        </div>
+
+        <div class="text">
+            WORKING ON IT<span class="dots"></span>
+        </div>
+
+    </div>
+
+</body>
+</html>

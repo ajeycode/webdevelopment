@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working On It</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(77, 16, 108);
+        }
+
+        .container {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .flowers {
+            display: flex;
+        }
+
+        .flowers span {
+            display: inline-block;
+            font-size: 30px;
+            padding: 10px;
+            animation: bounce 0.3s infinite ease-in-out;
+        }
+
+        .flowers span:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .flowers span:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .flowers span:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        .text {
+            color: rgb(181, 230, 132);
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="flowers">
+            <span>🌸</span>
+            <span>🌸</span>
+            <span>🌸</span>
+        </div>
+
+        <div class="text">
+            WORKING ON IT....
+        </div>
+
+    </div>
+
+</body>
+</html>

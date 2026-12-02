@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: rgb(77, 16, 108);
+         }
+         .container{
+            position: absolute;
+            transform: translate(-50%, -50%);
+            left: 50%;
+            top: 50%;
+            display: flex;
+            justify-content: center;
+         }
+         div{
+            color: rgb(181, 230, 132);
+             left: 50%;
+            top: 50%;
+            
+         }
+
+         span{
+            font-size: larger;
+           padding: 10px;
+         }
+         .container span{
+            display: inline-block;
+            animation: bounce 0.3s infinite ease-in-out;
+         }
+         .container span:nth-child(1){
+             animation-delay: 0s;
+         }
+          .container span:nth-child(2){
+             animation-delay: 0.1s;
+         }
+          .container span:nth-child(3){
+             animation-delay: 0.2s;
+         }
+        @keyframes bounce{
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(-15px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <span>🌸</span> <span>🌸</span> <span>🌸</span>
+
+   <div>
+    WORKING ON IT....
+   </div>
+
+    </div>
+</body>
+</html>
